@@ -33,3 +33,6 @@ Serve this directory over HTTP (service workers require HTTPS or localhost). Exa
 
 ## Verify
 Run `node tests/smoke.mjs` and `node tests/check-inline.mjs`. The app has no build step or framework dependency.
+## openKylin remote integration
+
+The `afa/openkylin-remote-v1` development branch adds an openKylin 3.0 SP1 remote-workstation launcher, shared integration contract, API specification, deployment/security runbook, and CI contract test. It is currently an integration scaffold: no remote host, identity gateway, desktop stream, or MCP bridge is provisioned or connected. See [the integration runbook](integrations/openkylin/README.md) and [acceptance checklist](integrations/openkylin/ACCEPTANCE.md). Paid resources remain disabled by default.

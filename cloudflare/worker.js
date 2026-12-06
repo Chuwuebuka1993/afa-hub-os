@@ -18,7 +18,7 @@ export default {
 
     if (!response) {
       const upstream = await fetch(
-        'https://raw.githubusercontent.com/Chuwuebuka1993/aether-hub/main/' + file
+        'https://raw.githubusercontent.com/Chuwuebuka1993/afa-hub-os/main/' + file
       );
 
       if (!upstream.ok) {

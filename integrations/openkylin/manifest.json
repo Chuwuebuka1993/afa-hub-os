@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "integration": "openkylin",
+  "release": "3.0 SP1",
+  "deployment": {
+    "mode": "remote",
+    "provisioning": "user-controlled",
+    "desktopImageArchitectures": [
+      "amd64",
+      "arm64",
+      "loongarch"
+    ],
+    "serverImageRelease": "3.0",
+    "serverImageSp1Available": false
+  },
+  "applications": [
+    "afa-hub-os",
+    "afa-agent",
+    "sound-signature-studio"
+  ],
+  "capabilities": [
+    "remote-desktop",
+    "remote-terminal",
+    "workspace-files",
+    "mcp-proxy",
+    "health-status"
+  ],
+  "security": {
+    "requireAuthenticatedGateway": true,
+    "clientStoresAccessTokens": false,
+    "serverToHostCredentialsInSecretsOnly": true,
+    "defaultCommandPolicy": "deny",
+    "auditRequired": true,
+    "perUserIsolationRequired": true
+  },
+  "billing": {
+    "freeFirst": true,
+    "paidResourcesEnabledByDefault": false,
+    "explicitApprovalRequiredForPaidResources": true
+  },
+  "state": "integration-scaffold"
+}
