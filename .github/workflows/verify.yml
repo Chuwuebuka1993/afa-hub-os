@@ -20,7 +20,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Run smoke and syntax checks
+      - name: Run smoke, syntax, and MCP security contract tests
         run: |
           node tests/smoke.mjs
           node tests/check-inline.mjs
+          node --test tests/mcp.test.mjs
