@@ -1,6 +1,14 @@
+import { handleMcpRequest } from './mcp.js';
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    // Authenticated, read-only MCP control plane. Secrets are configured as Worker secrets.
+    if (url.pathname === '/mcp') {
+      return handleMcpRequest(request, env);
+    }
+
     const file = url.pathname === '/' ? 'index.html' : url.pathname.slice(1);
     const types = {
       'index.html': 'text/html; charset=utf-8',
