@@ -20,8 +20,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Run smoke, syntax and AFA-CEIRI conformance checks
+      - name: Run smoke, syntax, AFA-CEIRI and AFA Core checks
         run: |
           node tests/smoke.mjs
           node tests/check-inline.mjs
           node tests/ceiri-encoding.mjs
+          node research/afa-core/reference/afa-core.test.mjs
